@@ -44,6 +44,6 @@ EndIf
 ```
 
 In BRL.D3D9Max2D, add the following line to TD3D9Max2DDriver.ResetDevice():
-``ruby
+```ruby
 _d3dDev.SetRenderState D3DRS_ZENABLE,False
 ```
