@@ -1,1 +1,2 @@
-Welcome to the maxb3d wiki!
+# MaxB3D - A 3D engine inspired by MiniB3D
+
