@@ -2,6 +2,10 @@ MaxB3D has a very different syntax than Blitz3D/MiniB3D. This was done in order 
 
 ### Entity
 
+### Camera
+
 ### Mesh
+
+### Sprite
 
 ### Surface
