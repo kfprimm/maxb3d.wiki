@@ -9,3 +9,7 @@ As a general rule, all functions in Blitz3D that set properties (such as EntityC
 
 ### Camera
 * CameraClsColor -> SetEntityColor
+
+### Sprite
+* RotateSprite -> SetSpriteAngle
+* HandleSprite -> SetSpriteHandle
