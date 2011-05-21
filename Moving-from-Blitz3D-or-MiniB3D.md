@@ -4,10 +4,10 @@ As a general rule, any function that set a property (i.e. **EntityColor**) now h
 
 For each 'Set' function, a corresponding 'Get' function has been added.
 
-### Entity
+## Entity
 **PointEntity** accepts, in addition to a TEntity, coordinates stored in a Float[].
 
-### Camera
+## Camera
 For the most part, cameras have remained the same with the exception of two things: no more **CameraClsColor**, and the addition of exponential fog.
 
 **CameraClsColor** has been removed in favor of **SetEntityColor** to cut down on the redundancy in functions.
@@ -17,10 +17,10 @@ In addition to the linear fog model supported in Blitz3D, **SetCameraFogMode** n
 ## MD2
 MD2 loading and animation have been merged with the 'normal' animation system and are no different than any other loaded mesh.
 
-### Mesh
+## Mesh
 
-### Sprite
+## Sprite
 
 
-### Surface
+## Surface
 For consistency, all previous vertex and triangle manipulation functions have been moved under the surface namespace.
