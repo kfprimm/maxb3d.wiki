@@ -18,6 +18,7 @@ In addition to the linear fog model supported in Blitz3D, **SetCameraFogMode** n
 MD2 loading and animation have been merged with the 'normal' animation system and are no different than any other loaded mesh.
 
 ## Mesh
+**LoadAnimMesh** has been removed in favor of simply calling **LoadMesh**.
 
 ## Sprite
 
