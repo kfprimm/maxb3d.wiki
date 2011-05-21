@@ -4,14 +4,12 @@ When a mesh is created, the url passed to TMeshLoader.Load. This a type function
 
 To begin, create a new type extending TMeshLoader and include a 'Run' method. After the type declaration, create a new instance of the type. 
 
-`
-Type TMeshLoaderTEST Extends TMeshLoader
-	Method Run(mesh:TMesh,stream:TStream,url:Object)
+`Type TMeshLoaderTEST Extends TMeshLoader`
+	`Method Run(mesh:TMesh,stream:TStream,url:Object)`
 		
-	End Method
-End Type
-New TMeshLoaderTEST
-`
+	`End Method`
+`End Type`
+`New TMeshLoaderTEST`
 
 The 'Run' method is where all the loader's logic must occur. 'Run' provides a mesh object for the loader to modify as well as (more commonly) load data into TSurface objects. Under no circumstances should a loader free the mesh.
 
@@ -21,18 +19,16 @@ When a new instance of the type is created, it is registered with MaxB3D for lat
 
 MaxB3D will call each instances' 'Run' method until a loader returns true.
 
-`
-Type TMeshLoaderTEST Extends TMeshLoader
-	Method Run(mesh:TMesh,stream:TStream,url:Object)
-		If url <> "thisisatestmeshloader" Return False
-		' ...
-		' Mesh loading code here 
-		' ...
-		Return True ' The string matched
-	End Method
-End Type
-New TMeshLoaderTEST
-`
+`Type TMeshLoaderTEST Extends TMeshLoader`
+	`Method Run(mesh:TMesh,stream:TStream,url:Object)`
+		`If url <> "thisisatestmeshloader" Return False`
+		`' ...`
+		`' Mesh loading code here `
+		`' ...`
+		`Return True ' The string matched`
+	`End Method`
+`End Type`
+`New TMeshLoaderTEST`
 
 If LoadMesh("thisisatestmeshloader") is called, then a valid (but empty) mesh will be returned.
 
