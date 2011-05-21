@@ -10,3 +10,4 @@ To get started, check out the following pages:
 * [[Function Name Changes]]
 * [[Moving from Blitz3D MiniB3D]]
 * [[Writing a mesh loader]]
+* [[BRL.DXGraphics and BRL.D3D9Max2D Tweak]]
