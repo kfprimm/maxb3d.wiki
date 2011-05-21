@@ -19,17 +19,18 @@ A stream and url object are also passed. The url object is what was passed to Lo
 When a new instance of the type is created, it is registered with MaxB3D for later use. Therefore, only one instance is ever needed.
 
 MaxB3D will call each instances' 'Run' method until a loader returns true.
-
-`Type TMeshLoaderTEST Extends TMeshLoader`
-	`Method Run(mesh:TMesh,stream:TStream,url:Object)`
-		`If url <> "thisisatestmeshloader" Return False`
-		`' ...`
-		`' Mesh loading code here `
-		`' ...`
-		`Return True ' The string matched`
-	`End Method`
-`End Type`
-`New TMeshLoaderTEST`
+```
+Type TMeshLoaderTEST Extends TMeshLoader
+	`Method Run(mesh:TMesh,stream:TStream,url:Object)
+		If url <> "thisisatestmeshloader" Return False
+		' ...
+		' Mesh loading code here 
+		' ...`
+		Return True ' The string matched
+	End Method
+End Type
+New TMeshLoaderTEST
+```
 
 If LoadMesh("thisisatestmeshloader") is called, then a valid (but empty) mesh will be returned.
 
