@@ -5,7 +5,7 @@ As a general rule, any function that set a property (i.e. **EntityColor**) now h
 For each 'Set' function, a corresponding 'Get' function has been added.
 
 ### Entity
-PointEntity accepts, in addition to a TEntity, coordinates stored in a Float[].
+**PointEntity** accepts, in addition to a TEntity, coordinates stored in a Float[].
 
 ### Camera
 For the most part, cameras have remained the same with the exception of two things: no more **CameraClsColor**, and the addition of exponential fog.
