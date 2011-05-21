@@ -32,14 +32,14 @@ MaxB3D will call each instances' 'Run' method until a loader returns true.
 
 If LoadMesh("thisisatestmeshloader") is called, then a valid (but empty) mesh will be returned.
 
-# Examples
+### Examples
 For examples, check:
 * MaxB3D.Primitives
 * MaxB3D.B3DLoader
 * MaxB3D.A3DSLoader
 * MaxB3D.HeightmapLoader
 
-# Modularizing a loader
+### Modularizing a loader
 Ideally, each loader should be contained to its own module. This way, the user can load only the required loaders, reducing executable size. 
 
 It is best practice to avoid importing MaxB3D.Functions as some users will chose to move to the OOP interface and not want the bulk brought along with that module.
