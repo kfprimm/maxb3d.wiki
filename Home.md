@@ -6,5 +6,7 @@ Referencing the [MiniB3D](http://www.minib3d.com) sources, MaxB3D has been writt
 Anyone who has used Blitz3D (or MiniB3D) before should feel comfortable with MaxB3D after a few minutes with it. 
 
 To get started, check out the following pages:
-[[Function Name Changes]]
-[[Moving from Blitz3D MiniB3D]]
+
+* [[Function Name Changes]]
+* [[Moving from Blitz3D MiniB3D]]
+* [[Writing a mesh loader]]
