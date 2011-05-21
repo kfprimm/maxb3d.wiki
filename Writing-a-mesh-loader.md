@@ -21,7 +21,7 @@ When a new instance of the type is created, it is registered with MaxB3D for lat
 MaxB3D will call each instances' 'Run' method until a loader returns true.
 ```
 Type TMeshLoaderTEST Extends TMeshLoader
-	`Method Run(mesh:TMesh,stream:TStream,url:Object)
+	Method Run(mesh:TMesh,stream:TStream,url:Object)
 		If url <> "thisisatestmeshloader" Return False
 		' ...
 		' Mesh loading code here 
