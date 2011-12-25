@@ -1,6 +1,6 @@
 MaxB3D provides an abstract loading system that allows for later expansion through a "plug 'n play" loader interface. Every included mesh loader utilizes this system.
 
-When a mesh is created, the url passed to TMeshLoader.Load. This a type function that will begin calling every mesh loader until one successfully loads mesh data. If no mesh is loaded, then a null value is returned.
+When a mesh is created, the url is passed to TMeshLoader.Load. This a type function that will begin calling every mesh loader until one signals that it was successful by returning 'True.' If no mesh is loaded, then a null value is returned.
 
 To begin, create a new type extending TMeshLoader and include a 'Run' method. After the type declaration, create a new instance of the type. 
 ```
@@ -45,6 +45,6 @@ For examples, check:
 ### Modularizing a loader
 Ideally, each loader should be contained to its own module. This way, the user can load only the required loaders, reducing executable size. 
 
-It is best practice to avoid importing MaxB3D.Functions as some users will chose to move to the OOP interface and not want the bulk brought along with that module.
+It is best practice to avoid importing MaxB3D.Functions as some users will choose to move to the OOP interface and not want the bulk brought along with that module.
 
 As a general rule, MaxB3D.Core will be the only MaxB3D module needed.
