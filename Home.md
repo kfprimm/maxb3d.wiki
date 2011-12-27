@@ -7,7 +7,11 @@ Anyone who has used Blitz3D (or MiniB3D) before should feel comfortable with Max
 
 To get started, check out the following pages:
 
-* [[Function Name Changes]]
-* [[Moving from Blitz3D or MiniB3D]]
-* [[Writing a mesh loader]]
 * [[BRL.DXGraphics Tweak]]
+* [[Moving from Blitz3D or MiniB3D]]
+* [[Function Name Changes]]
+
+For information about the internals, useful for contributers, check out:
+
+* [[Writing a mesh loader]]
+* [[Engine design]]
