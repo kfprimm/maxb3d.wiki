@@ -18,6 +18,7 @@ As a general rule, all functions in Blitz3D that set properties (such as EntityC
 * CopyMesh -> CloneMesh
 * CreateSurface -> AddMeshSurface
 * GetSurface -> GetMeshSurface
+* MeshWidth/MeshHeight/MeshDepth -> GetMeshSize
 
 ### Surface
 * CountVertices -> CountSurfaceVertices
