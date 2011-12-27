@@ -1,4 +1,4 @@
-MaxB3D is a large project that lacks extensive documentation. Therefore, this document is an attempt to familiarize anyone interesting in what's 'under the hood', or a developer who simply wishes to get the most out MaxB3D in their application.
+MaxB3D is a large project that lacks extensive documentation. Therefore, this document is an attempt to familiarize anyone interested in what's 'under the hood', or a developer who simply wishes to get the most out MaxB3D in their application.
 
 Central to MaxB3D's design is the utilization of BlitzMax's object-oriented type system and existing infastructure.
 
