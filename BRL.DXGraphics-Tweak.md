@@ -1,6 +1,6 @@
 In order for the Direct3D9 driver to properly work, the following code needs to be added into "OpenD3DDevice" function of brl.mod/dxgraphics.mod/d3d9graphics.bmx after pp:D3DPRESENT_PARAMETERS is defined.
 
-```ruby
+```blitzmax
 Function CheckDepthFormat(format)
     Return _d3d.CheckDeviceFormat(0,D3DDEVTYPE_HAL,D3DFMT_X8R8G8B8,D3DUSAGE_DEPTHSTENCIL,D3DRTYPE_SURFACE,format)=D3D_OK
 End Function
