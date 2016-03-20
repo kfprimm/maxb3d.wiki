@@ -2,8 +2,9 @@ MaxB3D provides an abstract loading system that allows for later expansion throu
 
 When a mesh is created, the url is passed to TMeshLoader.Load. This a type function that will begin calling every mesh loader until one signals that it was successful by returning 'True.' If no mesh is loaded, then a null value is returned.
 
-To begin, create a new type extending TMeshLoader and include a 'Run' method. After the type declaration, create a new instance of the type. 
-```
+To begin, create a new type extending TMeshLoader and include a 'Run' method. After the type declaration, create a new instance of the type.
+
+```blitzmax
 Type TMeshLoaderTEST Extends TMeshLoader
 	Method Run(mesh:TMesh,stream:TStream,url:Object)
 		
@@ -19,7 +20,8 @@ A stream and url object are also passed. The url object is what was passed to Lo
 When a new instance of the type is created, it is registered with MaxB3D for later use. Therefore, only one instance is ever needed.
 
 MaxB3D will call each instances' 'Run' method until a loader returns true.
-```
+
+```blitzmax
 Type TMeshLoaderTEST Extends TMeshLoader
 	Method Run(mesh:TMesh,stream:TStream,url:Object)
 		If url <> "thisisatestmeshloader" Return False
